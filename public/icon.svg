@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#1E293B" stroke-width="4"/>
+  <!-- Subtle strategic dot grid -->
+  <g fill="#334155">
+    <circle cx="112" cy="112" r="5"/>
+    <circle cx="192" cy="112" r="5"/>
+    <circle cx="272" cy="112" r="5"/>
+    <circle cx="352" cy="112" r="5"/>
+    <circle cx="400" cy="112" r="5"/>
+    <circle cx="112" cy="400" r="5"/>
+    <circle cx="192" cy="400" r="5"/>
+    <circle cx="272" cy="400" r="5"/>
+    <circle cx="352" cy="400" r="5"/>
+    <circle cx="400" cy="400" r="5"/>
+  </g>
+  <!-- Connector paths -->
+  <path d="M168 188C228 188 228 256 288 256" stroke="#64748B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M168 324C228 324 228 256 288 256" stroke="#64748B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M312 256L364 196" stroke="#8B5CF6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M312 256L364 316" stroke="#10B981" stroke-width="10" stroke-linecap="round"/>
+  <!-- Nodes matching MattStrat palette -->
+  <rect x="108" y="152" width="76" height="72" rx="18" fill="#3B82F6"/>
+  <rect x="108" y="288" width="76" height="72" rx="18" fill="#F59E0B"/>
+  <circle cx="288" cy="256" r="44" fill="#8B5CF6"/>
+  <circle cx="380" cy="184" r="30" fill="#10B981"/>
+  <circle cx="380" cy="328" r="30" fill="#E2E8F0"/>
+  <!-- Crisp M glint inside purple hub -->
+  <path d="M268 270V242L288 260L308 242V270" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

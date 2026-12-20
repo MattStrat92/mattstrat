@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+
+# Production build
+dist
+dist-ssr
+
+# Local env files & secrets
+.env
+.env.local
+.env.*.local
+
+# TypeScript & tooling caches
+tsconfig.tsbuildinfo
+.vercel
+
+# Logs & OS files
+*.log
+.DS_Store
